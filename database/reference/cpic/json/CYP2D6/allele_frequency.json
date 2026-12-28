@@ -1,0 +1,1738 @@
+[
+ {
+  "allele": "*1",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.21115738,
+   "American": 0.5164585,
+   "Central/South Asian": 0.29324096,
+   "East Asian": 0.25353962,
+   "European": 0.28500712,
+   "Latino": 0.36455274,
+   "Near Eastern": 0.24876314,
+   "Oceanian": 0.6170194,
+   "Sub-Saharan African": 0.15676576
+  }
+ },
+ {
+  "allele": "*1x2",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.007974796,
+   "American": 0.025994705,
+   "Central/South Asian": 0.005793713,
+   "East Asian": 0.0033543645,
+   "European": 0.008242789,
+   "Latino": 0.015091962,
+   "Near Eastern": 0.031482305,
+   "Oceanian": 0.118886255,
+   "Sub-Saharan African": 0.0057788896
+  }
+ },
+ {
+  "allele": "*1x\u22653",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.001,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.0006873065,
+   "Latino": 0.0005,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.002
+  }
+ },
+ {
+  "allele": "*2",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.15468602,
+   "American": 0.217449,
+   "Central/South Asian": 0.27445427,
+   "East Asian": 0.1191732,
+   "European": 0.18536054,
+   "Latino": 0.22684056,
+   "Near Eastern": 0.19004925,
+   "Oceanian": 0.0611197,
+   "Sub-Saharan African": 0.1738963
+  }
+ },
+ {
+  "allele": "*2x2",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.01866399,
+   "American": 0.0060559562,
+   "Central/South Asian": 0.0069125737,
+   "East Asian": 0.0045895264,
+   "European": 0.008509548,
+   "Latino": 0.011836204,
+   "Near Eastern": 0.03314872,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.018582173
+  }
+ },
+ {
+  "allele": "*2x\u22653",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.001,
+   "European": 0.001,
+   "Latino": 0.0005,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.003
+  }
+ },
+ {
+  "allele": "*3",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0032821998,
+   "American": 0.000654978,
+   "Central/South Asian": 0.0012986185,
+   "East Asian": 5.56167e-05,
+   "European": 0.015922716,
+   "Latino": 0.0071793622,
+   "Near Eastern": 0.0043491097,
+   "Oceanian": 0.0010404624,
+   "Sub-Saharan African": 0.0009698735
+  }
+ },
+ {
+  "allele": "*3x2",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": null,
+   "European": 0.0001,
+   "Latino": 0.0005,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*4",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.048111428,
+   "American": 0.10194215,
+   "Central/South Asian": 0.089567736,
+   "East Asian": 0.005269325,
+   "European": 0.1848476,
+   "Latino": 0.12051356,
+   "Near Eastern": 0.11405941,
+   "Oceanian": 0.017797798,
+   "Sub-Saharan African": 0.028676093
+  }
+ },
+ {
+  "allele": "*4x2",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.026700884,
+   "American": 0.0010676404,
+   "Central/South Asian": 0.00047151276,
+   "East Asian": 0.0,
+   "European": 0.0065507535,
+   "Latino": 0.0040316023,
+   "Near Eastern": 0.0032411083,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.019609926
+  }
+ },
+ {
+  "allele": "*4x\u22653",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.001,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.001
+  }
+ },
+ {
+  "allele": "*5",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.054194603,
+   "American": 0.01643337,
+   "Central/South Asian": 0.041759778,
+   "East Asian": 0.0482394,
+   "European": 0.029482473,
+   "Latino": 0.02915789,
+   "Near Eastern": 0.018235605,
+   "Oceanian": 0.03483003,
+   "Sub-Saharan African": 0.06219285
+  }
+ },
+ {
+  "allele": "*6",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0028887512,
+   "American": 0.0025018877,
+   "Central/South Asian": 0.00040183793,
+   "East Asian": 0.00015815398,
+   "European": 0.011197059,
+   "Latino": 0.0051102643,
+   "Near Eastern": 0.00543274,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*6x2",
+  "frequencies": {
+   "African American/Afro-Caribbean": 6.7795685e-05,
+   "American": 0.0,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": 0.00011035591,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*7",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0002489224,
+   "American": 0.0030718232,
+   "Central/South Asian": 0.0073079397,
+   "East Asian": 7.3912495e-05,
+   "European": 0.0005116425,
+   "Latino": 0.0,
+   "Near Eastern": 0.00286119,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*8",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0010120482,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.00022450546,
+   "Latino": 0.0,
+   "Near Eastern": 0.0,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*9",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0043313783,
+   "American": 0.007059503,
+   "Central/South Asian": 0.0018789063,
+   "East Asian": 0.0017375742,
+   "European": 0.02754178,
+   "Latino": 0.015500509,
+   "Near Eastern": 0.0038028897,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*9x2",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.000111773355,
+   "Latino": 0.0,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*10",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.038160447,
+   "American": 0.014500251,
+   "Central/South Asian": 0.07559443,
+   "East Asian": 0.4284454,
+   "European": 0.01571283,
+   "Latino": 0.026291614,
+   "Near Eastern": 0.06769364,
+   "Oceanian": 0.05713253,
+   "Sub-Saharan African": 0.048626088
+  }
+ },
+ {
+  "allele": "*10x2",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0011707664,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.005851049,
+   "European": 0.0001068211,
+   "Latino": 0.0016659324,
+   "Near Eastern": 0.0022595506,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*11",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.00028528165,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.000148423,
+   "Latino": 0.0,
+   "Near Eastern": 0.0,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*12",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.00066490064,
+   "American": 0.0063913045,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.00013778963,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.002101211
+  }
+ },
+ {
+  "allele": "*13",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.000562724,
+   "American": 0.001,
+   "Central/South Asian": 0.00074228394,
+   "East Asian": 0.0012615201,
+   "European": 0.00091628334,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.001
+  }
+ },
+ {
+  "allele": "*14",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.004713944,
+   "European": 0.0,
+   "Latino": 0.0,
+   "Near Eastern": null,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*15",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0009130435,
+   "Central/South Asian": 0.0,
+   "East Asian": 9.106044e-05,
+   "European": 0.0004858789,
+   "Latino": 0.0,
+   "Near Eastern": 0.0,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.0023071566
+  }
+ },
+ {
+  "allele": "*17",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.16882424,
+   "American": 0.0052698795,
+   "Central/South Asian": 0.0004806022,
+   "East Asian": 9.343609e-05,
+   "European": 0.0039216722,
+   "Latino": 0.023261126,
+   "Near Eastern": 0.030970177,
+   "Oceanian": 0.0010413943,
+   "Sub-Saharan African": 0.19355686
+  }
+ },
+ {
+  "allele": "*17x2",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0019977347,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": 0.008826584,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.002
+  }
+ },
+ {
+  "allele": "*18",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0013486103,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*19",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": 0.0003139269,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": 0.002224,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*20",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.00011437685,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*21",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0035356972,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*22",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.003,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*23",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*24",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*25",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*26",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*27",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.003,
+   "American": 0.003,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.00056961953,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.007,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0033542388
+  }
+ },
+ {
+  "allele": "*28",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0009319079,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.00021425438,
+   "European": 0.004213198,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*29",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.08743822,
+   "American": 0.0020174354,
+   "Central/South Asian": 0.0016065163,
+   "East Asian": 9.7904944e-05,
+   "European": 0.0010464214,
+   "Latino": 0.0152478125,
+   "Near Eastern": 0.0077560195,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.10825595
+  }
+ },
+ {
+  "allele": "*29x2",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0010999363,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": 0.00018922375,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.003
+  }
+ },
+ {
+  "allele": "*30",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*31",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.006,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.001476514,
+   "Latino": 0.007475,
+   "Near Eastern": 0.0,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*32",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.002,
+   "East Asian": 0.0,
+   "European": 0.003,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0004385813
+  }
+ },
+ {
+  "allele": "*33",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0022216009,
+   "Central/South Asian": 0.002,
+   "East Asian": 0.00021425438,
+   "European": 0.009507331,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*34",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.008890849,
+   "European": 0.010744718,
+   "Latino": 0.0005,
+   "Near Eastern": null,
+   "Oceanian": 0.0018,
+   "Sub-Saharan African": 0.001
+  }
+ },
+ {
+  "allele": "*35",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.008867127,
+   "American": 0.011335291,
+   "Central/South Asian": 0.008267974,
+   "East Asian": 0.0005036332,
+   "European": 0.05468046,
+   "Latino": 0.026583293,
+   "Near Eastern": 0.022185262,
+   "Oceanian": 0.003691906,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*35x2",
+  "frequencies": {
+   "African American/Afro-Caribbean": 9.041316e-05,
+   "American": 0.00020282187,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.00057484733,
+   "Latino": 0.00093648373,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*36",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.005231697,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.011395853,
+   "European": 0.00017518068,
+   "Latino": 0.002,
+   "Near Eastern": 0.0,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.004
+  }
+ },
+ {
+  "allele": "*36x2",
+  "frequencies": {
+   "African American/Afro-Caribbean": 9.2301394e-05,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.004052432,
+   "European": 0.0,
+   "Latino": 0.0005,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*37",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*38",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*39",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.020066908,
+   "American": 0.001,
+   "Central/South Asian": 0.0033921853,
+   "East Asian": 0.0056442493,
+   "European": 0.014010031,
+   "Latino": 0.008,
+   "Near Eastern": 0.026844444,
+   "Oceanian": 0.0063141957,
+   "Sub-Saharan African": 0.00080620806
+  }
+ },
+ {
+  "allele": "*40",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.004642406,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.00069944287,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.013845487
+  }
+ },
+ {
+  "allele": "*41",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.037086975,
+   "American": 0.027095573,
+   "Central/South Asian": 0.11927969,
+   "East Asian": 0.023172446,
+   "European": 0.09237511,
+   "Latino": 0.051015634,
+   "Near Eastern": 0.15358411,
+   "Oceanian": 0.032435685,
+   "Sub-Saharan African": 0.044932652
+  }
+ },
+ {
+  "allele": "*41x2",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.00059508317,
+   "American": 0.0,
+   "Central/South Asian": 0.00049214147,
+   "East Asian": 0.00022746579,
+   "European": 0.00033715033,
+   "Latino": 8.218229e-05,
+   "Near Eastern": 0.004381261,
+   "Oceanian": 0.0,
+   "Sub-Saharan African": 0.00042204256
+  }
+ },
+ {
+  "allele": "*42",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0036646896,
+   "American": 0.0,
+   "Central/South Asian": 0.00077314815,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.001
+  }
+ },
+ {
+  "allele": "*43",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.006397251,
+   "American": 0.0,
+   "Central/South Asian": 0.01,
+   "East Asian": 0.00038300423,
+   "European": 0.00058934913,
+   "Latino": null,
+   "Near Eastern": 0.003,
+   "Oceanian": 0.002,
+   "Sub-Saharan African": 0.0100665875
+  }
+ },
+ {
+  "allele": "*43x2",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.001,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.001
+  }
+ },
+ {
+  "allele": "*44",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.00041258382,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*45",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.05011446,
+   "American": 0.003,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.038135953
+  }
+ },
+ {
+  "allele": "*45x2",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0010954796,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": 0.0,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.001
+  }
+ },
+ {
+  "allele": "*46",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.010738235,
+   "American": 0.001,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.003,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.004215873
+  }
+ },
+ {
+  "allele": "*47",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0003937946,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*48",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.00024301164,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*49",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.009911487,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*50",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.00039791822,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*51",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.00048685525,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*52",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0016893354,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0012988754
+  }
+ },
+ {
+  "allele": "*53",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.00019958949,
+   "European": null,
+   "Latino": 0.005,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*54",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0004402299,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*55",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.00019958949,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*56",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0015748427,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.0008093927,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.002
+  }
+ },
+ {
+  "allele": "*58",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0012297297,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*59",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.001,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.003719603,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*60",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0014483429,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*61",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*63",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.00028595122,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*64",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*65",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.029529046,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*68",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.001,
+   "Central/South Asian": 0.001,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*69",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.002,
+   "East Asian": 0.010007915,
+   "European": 0.001,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.001
+  }
+ },
+ {
+  "allele": "*70",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*71",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0020697587,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": 0.042666666,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*73",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0022734273
+  }
+ },
+ {
+  "allele": "*74",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0013710798
+  }
+ },
+ {
+  "allele": "*75",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.00029222333,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*82",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.009419355,
+   "Central/South Asian": 0.00089590444,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": 0.021,
+   "Near Eastern": 0.0,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*84",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.003,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.001
+  }
+ },
+ {
+  "allele": "*85",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*86",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.021387372,
+   "East Asian": 0.0001941358,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*99",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.002,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*100",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": null,
+   "Central/South Asian": 0.003,
+   "East Asian": null,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*101",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": null,
+   "Central/South Asian": 0.003,
+   "East Asian": null,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*102",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": 0.0033,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*103",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": 0.0033,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*104",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": 0.0033,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*105",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": 0.006,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*106",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.001,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.015
+  }
+ },
+ {
+  "allele": "*108",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.003,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*111",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.008,
+   "East Asian": 0.0,
+   "European": 0.004,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*112",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.002,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*113",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.008,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*114",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": 0.0007862866,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": null
+  }
+ },
+ {
+  "allele": "*117",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.004,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*119",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.001,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*121",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.003,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*122",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.003,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.001
+  }
+ },
+ {
+  "allele": "*125",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.003,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.003
+  }
+ },
+ {
+  "allele": "*139",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.001,
+   "East Asian": 0.0,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.001
+  }
+ },
+ {
+  "allele": "*144",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.001,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0
+  }
+ },
+ {
+  "allele": "*146x2",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": null,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.00052
+  }
+ },
+ {
+  "allele": "*149",
+  "frequencies": {
+   "African American/Afro-Caribbean": 0.0,
+   "American": 0.0,
+   "Central/South Asian": 0.0,
+   "East Asian": 0.001,
+   "European": 0.0,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.0026
+  }
+ },
+ {
+  "allele": "*152",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": null,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.00052
+  }
+ },
+ {
+  "allele": "*153",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": null,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.00052
+  }
+ },
+ {
+  "allele": "*154",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": null,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.00052
+  }
+ },
+ {
+  "allele": "*155",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": null,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.00104
+  }
+ },
+ {
+  "allele": "*156",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": null,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.00104
+  }
+ },
+ {
+  "allele": "*157",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": null,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.00052
+  }
+ },
+ {
+  "allele": "*158",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": null,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.00208
+  }
+ },
+ {
+  "allele": "*159",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": null,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.00052
+  }
+ },
+ {
+  "allele": "*160",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": null,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.00052
+  }
+ },
+ {
+  "allele": "*161",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": null,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.00208
+  }
+ },
+ {
+  "allele": "*162",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": null,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.00052
+  }
+ },
+ {
+  "allele": "*163",
+  "frequencies": {
+   "African American/Afro-Caribbean": null,
+   "American": null,
+   "Central/South Asian": null,
+   "East Asian": null,
+   "European": null,
+   "Latino": null,
+   "Near Eastern": null,
+   "Oceanian": null,
+   "Sub-Saharan African": 0.00052
+  }
+ }
+]

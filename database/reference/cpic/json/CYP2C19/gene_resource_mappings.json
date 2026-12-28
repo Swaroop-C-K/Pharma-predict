@@ -1,0 +1,27 @@
+[
+ {
+  "source": "HGNC",
+  "code_type": "Symbol",
+  "code": "CYP2C19"
+ },
+ {
+  "source": "HGNC",
+  "code_type": "HGNC ID",
+  "code": "HGNC:2621"
+ },
+ {
+  "source": "NCBI",
+  "code_type": "Gene ID",
+  "code": "1557"
+ },
+ {
+  "source": "Ensembl",
+  "code_type": "Ensembl ID",
+  "code": "ENSG00000165841"
+ },
+ {
+  "source": "ClinPGx",
+  "code_type": "ClinPGx ID",
+  "code": "PA124"
+ }
+]

@@ -1,0 +1,17 @@
+{
+ "gene": "CYP2D6",
+ "source": "CPIC (cpicpgx.org) / PharmVar (pharmvar.org) tables supplied by project owner",
+ "converted_at": "2026-12-27T12:00:55.158337+00:00",
+ "diplotype_table_generated_on": "2026-12-11 11:01:57.869000",
+ "allele_definition_changelog_latest": "2026-12-09: added changes to *15 core allele due to new *15 suballele on *2 background",
+ "licence_note": "Verify CPIC/PharmVar licence/terms before any redistribution; used here for academic research.",
+ "source_files_sha256": {
+  "CYP2D6-Gene_Resource_Mappings.xlsx": "2b8436560453a14e98944b6615569f33d50ae13ac7d7d6e64fb662339c7ce0cf",
+  "CYP2D6_CDS.xlsx": "5fae2f9173a303bb81c9df2d49d4e39a2140ff5addf6d290a4b2f0bb1feb114b",
+  "CYP2D6_Diplotype_Phenotype_Table.xlsx": "59372eac6972d47703a2838e7d53932f53fedf1335795da4480e4c7ca4c7d3b1",
+  "CYP2D6_allele_definition_table.xlsx": "87261fe02ce99f89582eabab477061e4ad00ab2ebd50e8409cd9c1619015672e",
+  "CYP2D6_allele_functionality_reference.xlsx": "cca978c290488540c99d22d6ab4ee2f7375ab442d898bcd2d8a90565a123bb48",
+  "CYP2D6_frequency_table.xlsx": "248ea21703493aa847990259b42c665e32797567bf50cc1d303cc5812cd80875",
+  "CYP2D6_phenotypes.xlsx": "cd044e64837d5b2120b34e2a8339a64ca7b2438b50f23cab39f896fbc8c8f645"
+ }
+}

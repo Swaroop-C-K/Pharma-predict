@@ -1,0 +1,137 @@
+[
+ {
+  "allele1_function": "Increased function",
+  "allele2_function": "Increased function",
+  "activity_value1": "n/a",
+  "activity_value2": "n/a",
+  "activity_score": "n/a",
+  "phenotype": "CYP2C19 Ultrarapid Metabolizer",
+  "description": "An individual carrying two increased function alleles"
+ },
+ {
+  "allele1_function": "Increased function",
+  "allele2_function": "Normal function",
+  "activity_value1": "n/a",
+  "activity_value2": "n/a",
+  "activity_score": "n/a",
+  "phenotype": "CYP2C19 Rapid Metabolizer",
+  "description": "An individual carrying one normal function allele and one increased function allele"
+ },
+ {
+  "allele1_function": "No function",
+  "allele2_function": "No function",
+  "activity_value1": "n/a",
+  "activity_value2": "n/a",
+  "activity_score": "n/a",
+  "phenotype": "CYP2C19 Poor Metabolizer",
+  "description": "An individual carrying two no function alleles"
+ },
+ {
+  "allele1_function": "Normal function",
+  "allele2_function": "Normal function",
+  "activity_value1": "n/a",
+  "activity_value2": "n/a",
+  "activity_score": "n/a",
+  "phenotype": "CYP2C19 Normal Metabolizer",
+  "description": "An individual carrying two normal function alleles"
+ },
+ {
+  "allele1_function": "Decreased function",
+  "allele2_function": "No function",
+  "activity_value1": "n/a",
+  "activity_value2": "n/a",
+  "activity_score": "n/a",
+  "phenotype": "CYP2C19 Likely Poor Metabolizer",
+  "description": "An individual carrying one decreased function allele and one no function allele"
+ },
+ {
+  "allele1_function": "Decreased function",
+  "allele2_function": "Normal function",
+  "activity_value1": "n/a",
+  "activity_value2": "n/a",
+  "activity_score": "n/a",
+  "phenotype": "CYP2C19 Likely Intermediate Metabolizer",
+  "description": "An individual carrying one normal function allele and one decreased function allele"
+ },
+ {
+  "allele1_function": "Decreased function",
+  "allele2_function": "Increased function",
+  "activity_value1": "n/a",
+  "activity_value2": "n/a",
+  "activity_score": "n/a",
+  "phenotype": "CYP2C19 Likely Intermediate Metabolizer",
+  "description": "An individual carrying one increased function allele and one decreased function allele"
+ },
+ {
+  "allele1_function": "Decreased function",
+  "allele2_function": "Decreased function",
+  "activity_value1": "n/a",
+  "activity_value2": "n/a",
+  "activity_score": "n/a",
+  "phenotype": "CYP2C19 Likely Intermediate Metabolizer",
+  "description": "An individual carrying two decreased function alleles"
+ },
+ {
+  "allele1_function": "Normal function",
+  "allele2_function": "No function",
+  "activity_value1": "n/a",
+  "activity_value2": "n/a",
+  "activity_score": "n/a",
+  "phenotype": "CYP2C19 Intermediate Metabolizer",
+  "description": "An individual carrying one normal function allele and one no function allele"
+ },
+ {
+  "allele1_function": "Increased function",
+  "allele2_function": "No function",
+  "activity_value1": "n/a",
+  "activity_value2": "n/a",
+  "activity_score": "n/a",
+  "phenotype": "CYP2C19 Intermediate Metabolizer",
+  "description": "An individual carrying one increased function allele and one no function allele"
+ },
+ {
+  "allele1_function": "Uncertain function",
+  "allele2_function": "Uncertain function",
+  "activity_value1": "n/a",
+  "activity_value2": "n/a",
+  "activity_score": "n/a",
+  "phenotype": "CYP2C19 Indeterminate",
+  "description": "An individual carrying two uncertain function alleles"
+ },
+ {
+  "allele1_function": "Uncertain function",
+  "allele2_function": "Increased function",
+  "activity_value1": "n/a",
+  "activity_value2": "n/a",
+  "activity_score": "n/a",
+  "phenotype": "CYP2C19 Indeterminate",
+  "description": "An individual carrying one increased function allele and one uncertain function allele"
+ },
+ {
+  "allele1_function": "Uncertain function",
+  "allele2_function": "Normal function",
+  "activity_value1": "n/a",
+  "activity_value2": "n/a",
+  "activity_score": "n/a",
+  "phenotype": "CYP2C19 Indeterminate",
+  "description": "An individual carrying one normal function allele and one uncertain function allele"
+ },
+ {
+  "allele1_function": "Uncertain function",
+  "allele2_function": "Decreased function",
+  "activity_value1": "n/a",
+  "activity_value2": "n/a",
+  "activity_score": "n/a",
+  "phenotype": "CYP2C19 Indeterminate",
+  "description": "An individual carrying one decreased function allele and one uncertain function allele"
+ },
+ {
+  "allele1_function": "Uncertain function",
+  "allele2_function": "No function",
+  "activity_value1": "n/a",
+  "activity_value2": "n/a",
+  "activity_score": "n/a",
+  "phenotype": "CYP2C19 Indeterminate",
+  "description": "An individual carrying one no function allele and one uncertain function allele"
+ }
+]

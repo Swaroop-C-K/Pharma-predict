@@ -1,0 +1,1100 @@
+[
+ {
+  "allele": "*1",
+  "activity_value": "1.0",
+  "clinical_function": "Normal function",
+  "strength_of_evidence": null
+ },
+ {
+  "allele": "*1x2",
+  "activity_value": "2.0",
+  "clinical_function": "Increased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*1x\u22653",
+  "activity_value": "\u22653.0",
+  "clinical_function": "Increased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*2",
+  "activity_value": "1.0",
+  "clinical_function": "Normal function",
+  "strength_of_evidence": "Moderate"
+ },
+ {
+  "allele": "*2x2",
+  "activity_value": "2.0",
+  "clinical_function": "Increased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*2x\u22653",
+  "activity_value": "\u22653.0",
+  "clinical_function": "Increased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*3",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*3x2",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*4",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Strong"
+ },
+ {
+  "allele": "*4x2",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Moderate"
+ },
+ {
+  "allele": "*4x\u22653",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Moderate"
+ },
+ {
+  "allele": "*5",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Definitve"
+ },
+ {
+  "allele": "*6",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Strong"
+ },
+ {
+  "allele": "*6x2",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*7",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*8",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*9",
+  "activity_value": "0.25",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Moderate"
+ },
+ {
+  "allele": "*9x2",
+  "activity_value": "0.5",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*10",
+  "activity_value": "0.25",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Strong"
+ },
+ {
+  "allele": "*10x2",
+  "activity_value": "0.5",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*11",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*12",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*13",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*13+*1",
+  "activity_value": "1.0",
+  "clinical_function": "Normal function",
+  "strength_of_evidence": null
+ },
+ {
+  "allele": "*13+*1x2",
+  "activity_value": "2.0",
+  "clinical_function": "Increased function",
+  "strength_of_evidence": null
+ },
+ {
+  "allele": "*13+*2",
+  "activity_value": "1.0",
+  "clinical_function": "Normal function",
+  "strength_of_evidence": null
+ },
+ {
+  "allele": "*13+*68x2+*4",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": null
+ },
+ {
+  "allele": "*14",
+  "activity_value": "0.5",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*15",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*17",
+  "activity_value": "0.5",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Moderate"
+ },
+ {
+  "allele": "*17x2",
+  "activity_value": "1.0",
+  "clinical_function": "Normal function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*18",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Moderate"
+ },
+ {
+  "allele": "*19",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*20",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*21",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*22",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*23",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*24",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*25",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*26",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*27",
+  "activity_value": "1.0",
+  "clinical_function": "Normal function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*27x2",
+  "activity_value": "2.0",
+  "clinical_function": "Increased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*28",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*28x2",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*29",
+  "activity_value": "0.5",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Moderate"
+ },
+ {
+  "allele": "*29x2",
+  "activity_value": "1.0",
+  "clinical_function": "Normal function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*30",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*31",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Moderate"
+ },
+ {
+  "allele": "*32",
+  "activity_value": "0.25",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*33",
+  "activity_value": "1.0",
+  "clinical_function": "Normal function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*34",
+  "activity_value": "1.0",
+  "clinical_function": "Normal function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*35",
+  "activity_value": "1.0",
+  "clinical_function": "Normal function",
+  "strength_of_evidence": "Moderate"
+ },
+ {
+  "allele": "*35x2",
+  "activity_value": "2.0",
+  "clinical_function": "Increased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*36",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Moderate"
+ },
+ {
+  "allele": "*36+*10",
+  "activity_value": "0.25",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": null
+ },
+ {
+  "allele": "*36+*10x2",
+  "activity_value": "0.5",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": null
+ },
+ {
+  "allele": "*36x2",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*36x2+*10",
+  "activity_value": "0.25",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": null
+ },
+ {
+  "allele": "*36x2+*10x2",
+  "activity_value": "0.5",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": null
+ },
+ {
+  "allele": "*37",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*38",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*39",
+  "activity_value": "1.0",
+  "clinical_function": "Normal function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*40",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Moderate"
+ },
+ {
+  "allele": "*41",
+  "activity_value": "0.25",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Strong"
+ },
+ {
+  "allele": "*41x2",
+  "activity_value": "0.5",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*41x3",
+  "activity_value": "0.75",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*42",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*43",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*43x2",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*44",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*45",
+  "activity_value": "1.0",
+  "clinical_function": "Normal function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*45x2",
+  "activity_value": "2.0",
+  "clinical_function": "Increased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*46",
+  "activity_value": "1.0",
+  "clinical_function": "Normal function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*47",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*48",
+  "activity_value": "1.0",
+  "clinical_function": "Normal function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*49",
+  "activity_value": "0.5",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*50",
+  "activity_value": "0.5",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*51",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*52",
+  "activity_value": "0.25",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*53",
+  "activity_value": "1.0",
+  "clinical_function": "Normal function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*54",
+  "activity_value": "0.5",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*55",
+  "activity_value": "0.5",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*56",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*58",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*59",
+  "activity_value": "0.5",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Moderate"
+ },
+ {
+  "allele": "*60",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*61",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*62",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*63",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*64",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*65",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*68",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*68+*2",
+  "activity_value": "1.0",
+  "clinical_function": "Normal function",
+  "strength_of_evidence": null
+ },
+ {
+  "allele": "*68+*4",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": null
+ },
+ {
+  "allele": "*69",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*70",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*71",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*72",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*73",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*74",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*75",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*81",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*82",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*83",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*84",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*85",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*86",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*87",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*88",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*89",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*90",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*91",
+  "activity_value": "0.25",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*92",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*93",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*94",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*95",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*96",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*97",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*98",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*99",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*100",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*101",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*102",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*103",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*104",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*105",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*106",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*107",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*108",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*109",
+  "activity_value": "0.25",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*110",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*111",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*112",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*113",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*114",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*115",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*116",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*117",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*118",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*119",
+  "activity_value": "0.25",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*120",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*121",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*122",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*123",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*124",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*125",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*126",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*127",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*128",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*129",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*130",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*131",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*132",
+  "activity_value": "0.25",
+  "clinical_function": "Decreased function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*133",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*134",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*135",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*136",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*137",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*138",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*139",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*140",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*141",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*142",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*143",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*144",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*145",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*146",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*146x2",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*147",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*148",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*149",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*152",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*153",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*154",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*155",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*156",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "Limited"
+ },
+ {
+  "allele": "*157",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*158",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*159",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*160",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ },
+ {
+  "allele": "*161",
+  "activity_value": "0.0",
+  "clinical_function": "No function",
+  "strength_of_evidence": "limited"
+ },
+ {
+  "allele": "*162",
+  "activity_value": "n/a",
+  "clinical_function": "Uncertain function",
+  "strength_of_evidence": "Inadequate"
+ },
+ {
+  "allele": "*163",
+  "activity_value": "n/a",
+  "clinical_function": "Unknown function",
+  "strength_of_evidence": "No Evidence"
+ }
+]

@@ -1,0 +1,17 @@
+{
+ "gene": "CYP2C19",
+ "source": "CPIC (cpicpgx.org) / PharmVar (pharmvar.org) tables supplied by project owner",
+ "converted_at": "2026-12-27T12:00:53.587032+00:00",
+ "diplotype_table_generated_on": "2026-12-11 11:01:56.903000",
+ "allele_definition_changelog_latest": "2026-08-03: added *43-*52; *2 core allele definition changed, see Notes tab row 12",
+ "licence_note": "Verify CPIC/PharmVar licence/terms before any redistribution; used here for academic research.",
+ "source_files_sha256": {
+  "CYP2C19-Gene_Resource_Mappings.xlsx": "5136e20911480dcc298d944e56868b199672a450a2249d67bcdc2337a056ef74",
+  "CYP2C19_CDS.xlsx": "8a57baad6513222cc1947e95f36da76b36869286c12a664af939b3f99820b2d8",
+  "CYP2C19_Diplotype_Phenotype_Table.xlsx": "028f3ce29f3274f9108fdf2cec589c25bc6a0efe43172d448c131afbb2d6cc69",
+  "CYP2C19_allele_definition_table.xlsx": "0e9c6d7797ddb28e9e7c67524cccfa2bdb3a89be929ee164c618d872a2c6c1b6",
+  "CYP2C19_allele_functionality_reference.xlsx": "2e8636aca78dba0e9bd80be599ed85e92be27fa374718e95330ebf6bc82bd79f",
+  "CYP2C19_frequency_table.xlsx": "eaf0ef613e600df0d2ac6bcd01006ca307ab3a85ba6fd93c8178820c7e61cd68",
+  "CYP2C19_phenotypes.xlsx": "a860d328883295936538a8beb972ce2d1bd335516eb7c34d5aff90efd48323a4"
+ }
+}

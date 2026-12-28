@@ -1,0 +1,787 @@
+{
+ "gene": "CYP2C19",
+ "variants": [
+  {
+   "col": 1,
+   "name": "-806C>T",
+   "protein_effect": "p.expression",
+   "grch38_position": "g.94761900C>T",
+   "ng_position": "g.4220C>T",
+   "rsid": "rs12248560"
+  },
+  {
+   "col": 2,
+   "name": "1A>G",
+   "protein_effect": "p.M1V",
+   "grch38_position": "g.94762706A>G",
+   "ng_position": "g.5026A>G",
+   "rsid": "rs28399504"
+  },
+  {
+   "col": 3,
+   "name": "7C>T",
+   "protein_effect": "p.P3S",
+   "grch38_position": "g.94762712C>T",
+   "ng_position": "g.5032C>T",
+   "rsid": "rs367543002"
+  },
+  {
+   "col": 4,
+   "name": "10T>C",
+   "protein_effect": "p.F4L",
+   "grch38_position": "g.94762715T>C",
+   "ng_position": "g.5035T>C",
+   "rsid": "rs367543003"
+  },
+  {
+   "col": 5,
+   "name": "50T>C",
+   "protein_effect": "p.L17P",
+   "grch38_position": "g.94762755T>C",
+   "ng_position": "g.5075T>C",
+   "rsid": "rs55752064"
+  },
+  {
+   "col": 6,
+   "name": "55A>C",
+   "protein_effect": "p.I19L",
+   "grch38_position": "g.94762760A>C",
+   "ng_position": "g.5080A>C",
+   "rsid": "rs17882687"
+  },
+  {
+   "col": 7,
+   "name": "83A>T",
+   "protein_effect": "p.K28I",
+   "grch38_position": "g.94762788A>T",
+   "ng_position": "g.5108A>T",
+   "rsid": "rs1564656981"
+  },
+  {
+   "col": 8,
+   "name": "151A>G",
+   "protein_effect": "p.S51G",
+   "grch38_position": "g.94762856A>G",
+   "ng_position": "g.5176A>G",
+   "rsid": "rs1564657013"
+  },
+  {
+   "col": 9,
+   "name": "12401C>T",
+   "protein_effect": "p.R73C",
+   "grch38_position": "g.94775106C>T",
+   "ng_position": "g.17426C>T",
+   "rsid": "rs145328984"
+  },
+  {
+   "col": 10,
+   "name": "12416C>T",
+   "protein_effect": "p.H78Y",
+   "grch38_position": "g.94775121C>T",
+   "ng_position": "g.17441C>T",
+   "rsid": "rs1564660997"
+  },
+  {
+   "col": 11,
+   "name": "12455G>C",
+   "protein_effect": "p.G91R",
+   "grch38_position": "g.94775160G>C",
+   "ng_position": "g.17480G>C",
+   "rsid": "rs118203756"
+  },
+  {
+   "col": 12,
+   "name": "12480A>G",
+   "protein_effect": "p.H99R",
+   "grch38_position": "g.94775185A>G",
+   "ng_position": "g.17505A>G",
+   "rsid": "rs1288601658"
+  },
+  {
+   "col": 13,
+   "name": "12662A>G",
+   "protein_effect": "splicing defect",
+   "grch38_position": "g.94775367A>G",
+   "ng_position": "g.17687A>G",
+   "rsid": "rs12769205"
+  },
+  {
+   "col": 14,
+   "name": "12711T>C",
+   "protein_effect": "p.W120R",
+   "grch38_position": "g.94775416T>C",
+   "ng_position": "g.17736T>C",
+   "rsid": "rs41291556"
+  },
+  {
+   "col": 15,
+   "name": "12718A>C",
+   "protein_effect": "p.E122A",
+   "grch38_position": "g.94775423A>C",
+   "ng_position": "g.17743A>C",
+   "rsid": "rs17885179"
+  },
+  {
+   "col": 16,
+   "name": "12723C>T",
+   "protein_effect": "p.R124W",
+   "grch38_position": "g.94775428C>T",
+   "ng_position": "g.17748C>T",
+   "rsid": "rs202170044"
+  },
+  {
+   "col": 17,
+   "name": "12726C>T",
+   "protein_effect": "p.R125C",
+   "grch38_position": "g.94775431C>T",
+   "ng_position": "g.17751C>T",
+   "rsid": "rs200150287"
+  },
+  {
+   "col": 18,
+   "name": "12747C>T",
+   "protein_effect": "p.R132W",
+   "grch38_position": "g.94775452C>T",
+   "ng_position": "g.17772C>T",
+   "rsid": "rs149590953"
+  },
+  {
+   "col": 19,
+   "name": "12748G>A",
+   "protein_effect": "p.R132Q",
+   "grch38_position": "g.94775453G>A",
+   "ng_position": "g.17773G>A",
+   "rsid": "rs72552267"
+  },
+  {
+   "col": 20,
+   "name": "12784G>A",
+   "protein_effect": "p.R144H",
+   "grch38_position": "g.94775489G>A",
+   "ng_position": "g.17809G>A",
+   "rsid": "rs17884712"
+  },
+  {
+   "col": 21,
+   "name": "12802G>A",
+   "protein_effect": "p.R150H",
+   "grch38_position": "g.94775507G>A",
+   "ng_position": "g.17827G>A",
+   "rsid": "rs58973490"
+  },
+  {
+   "col": 22,
+   "name": "17839A>G",
+   "protein_effect": "p.N176S",
+   "grch38_position": "g.94780544A>G",
+   "ng_position": "g.22864A>G",
+   "rsid": "rs57700608"
+  },
+  {
+   "col": 23,
+   "name": "17868C>T",
+   "protein_effect": "p.R186C",
+   "grch38_position": "g.94780573C>T",
+   "ng_position": "g.22893C>T",
+   "rsid": "rs183701923"
+  },
+  {
+   "col": 24,
+   "name": "17869G>C",
+   "protein_effect": "p.R186P",
+   "grch38_position": "g.94780574G>C",
+   "ng_position": "g.22894G>C",
+   "rsid": "rs140278421"
+  },
+  {
+   "col": 25,
+   "name": "17874G>A",
+   "protein_effect": "p.D188N",
+   "grch38_position": "g.94780579G>A",
+   "ng_position": "g.22899G>A",
+   "rsid": "rs370803989"
+  },
+  {
+   "col": 26,
+   "name": "17948G>A",
+   "protein_effect": "p.W212X",
+   "grch38_position": "g.94780653G>A",
+   "ng_position": "g.22973G>A",
+   "rsid": "rs4986893"
+  },
+  {
+   "col": 27,
+   "name": "19153C>T",
+   "protein_effect": "p.P227L",
+   "grch38_position": "g.94781858C>T",
+   "ng_position": "g.24178C>T",
+   "rsid": "rs6413438"
+  },
+  {
+   "col": 28,
+   "name": "19154G>A",
+   "protein_effect": "splicing defect",
+   "grch38_position": "g.94781859G>A",
+   "ng_position": "g.24179G>A",
+   "rsid": "rs4244285"
+  },
+  {
+   "col": 29,
+   "name": "19239G>A",
+   "protein_effect": "p.D256N",
+   "grch38_position": "g.94781944G>A",
+   "ng_position": "g.24264G>A",
+   "rsid": "rs375781227"
+  },
+  {
+   "col": 30,
+   "name": "19294T>A",
+   "protein_effect": "splicing defect",
+   "grch38_position": "g.94781999T>A",
+   "ng_position": "g.24319T>A",
+   "rsid": "rs72558186"
+  },
+  {
+   "col": 31,
+   "name": "80155C>T",
+   "protein_effect": "p.R329C",
+   "grch38_position": "g.94842860C>T",
+   "ng_position": "g.85180C>T",
+   "rsid": "rs59734894"
+  },
+  {
+   "col": 32,
+   "name": "80156G>A",
+   "protein_effect": "p.R329H",
+   "grch38_position": "g.94842861G>A",
+   "ng_position": "g.85181G>A",
+   "rsid": "rs138142612"
+  },
+  {
+   "col": 33,
+   "name": "80161A>G",
+   "protein_effect": "p.I331V",
+   "grch38_position": "g.94842866A>G",
+   "ng_position": "g.85186A>G",
+   "rsid": "rs3758581"
+  },
+  {
+   "col": 34,
+   "name": "80174G>A",
+   "protein_effect": "p.R335Q",
+   "grch38_position": "g.94842879G>A",
+   "ng_position": "g.85199G>A",
+   "rsid": "rs118203757"
+  },
+  {
+   "col": 35,
+   "name": "80191G>C",
+   "protein_effect": "p.D341H",
+   "grch38_position": "g.94842896G>C",
+   "ng_position": "g.85216G>C",
+   "rsid": "rs770829708"
+  },
+  {
+   "col": 36,
+   "name": "80290G>A",
+   "protein_effect": "p.V374I",
+   "grch38_position": "g.94842995G>A",
+   "ng_position": "g.85315G>A",
+   "rsid": "rs113934938"
+  },
+  {
+   "col": 37,
+   "name": "80307C>A",
+   "protein_effect": "p.Y379*",
+   "grch38_position": "g.94843012C>A",
+   "ng_position": "g.85332C>A",
+   "rsid": "rs771120274"
+  },
+  {
+   "col": 38,
+   "name": "87254A>T",
+   "protein_effect": "p.N398Y",
+   "grch38_position": "g.94849959A>T",
+   "ng_position": "g.92279A>T",
+   "rsid": "rs1589379577"
+  },
+  {
+   "col": 39,
+   "name": "87290C>T",
+   "protein_effect": "p.R410C",
+   "grch38_position": "g.94849995C>T",
+   "ng_position": "g.92315C>T",
+   "rsid": "rs17879685"
+  },
+  {
+   "col": 40,
+   "name": "90033C>T",
+   "protein_effect": "p.R433W",
+   "grch38_position": "g.94852738C>T",
+   "ng_position": "g.95058C>T",
+   "rsid": "rs56337013"
+  },
+  {
+   "col": 41,
+   "name": "90060C>T",
+   "protein_effect": "p.R442C",
+   "grch38_position": "g.94852765C>T",
+   "ng_position": "g.95085C>T",
+   "rsid": "rs192154563"
+  },
+  {
+   "col": 42,
+   "name": "90080C>G",
+   "protein_effect": "p.F448L",
+   "grch38_position": "g.94852785C>G",
+   "ng_position": "g.95105C>G",
+   "rsid": "rs118203759"
+  },
+  {
+   "col": 43,
+   "name": "90209A>C",
+   "protein_effect": "p.X491C",
+   "grch38_position": "g.94852914A>C",
+   "ng_position": "g.95234A>C",
+   "rsid": "rs55640102"
+  },
+  {
+   "col": 44,
+   "name": "Structural Variation",
+   "protein_effect": null,
+   "grch38_position": null,
+   "ng_position": null,
+   "rsid": null
+  }
+ ],
+ "alleles": [
+  {
+   "allele": "*38",
+   "definition": {
+    "1": "C",
+    "2": "A",
+    "3": "C",
+    "4": "T",
+    "5": "T",
+    "6": "A",
+    "7": "A",
+    "8": "A",
+    "9": "C",
+    "10": "C",
+    "11": "G",
+    "12": "A",
+    "13": "A",
+    "14": "T",
+    "15": "A",
+    "16": "C",
+    "17": "C",
+    "18": "C",
+    "19": "G",
+    "20": "G",
+    "21": "G",
+    "22": "A",
+    "23": "C",
+    "24": "G",
+    "25": "G",
+    "26": "G",
+    "27": "C",
+    "28": "G",
+    "29": "G",
+    "30": "T",
+    "31": "C",
+    "32": "G",
+    "33": "A",
+    "34": "G",
+    "35": "G",
+    "36": "G",
+    "37": "C",
+    "38": "A",
+    "39": "C",
+    "40": "C",
+    "41": "C",
+    "42": "C",
+    "43": "A"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*1",
+   "definition": {
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*2",
+   "definition": {
+    "13": "R",
+    "21": "R",
+    "28": "A",
+    "33": "R"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*3",
+   "definition": {
+    "26": "A",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*4",
+   "definition": {
+    "1": "Y",
+    "2": "G",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*5",
+   "definition": {
+    "33": "G",
+    "40": "T"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*6",
+   "definition": {
+    "19": "A",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*7",
+   "definition": {
+    "30": "A",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*8",
+   "definition": {
+    "14": "C",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*9",
+   "definition": {
+    "20": "A",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*10",
+   "definition": {
+    "27": "T",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*11",
+   "definition": {
+    "21": "A",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*12",
+   "definition": {
+    "33": "G",
+    "43": "C"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*13",
+   "definition": {
+    "33": "G",
+    "39": "T"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*14",
+   "definition": {
+    "5": "C",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*15",
+   "definition": {
+    "6": "C",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*16",
+   "definition": {
+    "41": "T"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*17",
+   "definition": {
+    "1": "T",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*18",
+   "definition": {
+    "32": "A",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*19",
+   "definition": {
+    "8": "G",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*22",
+   "definition": {
+    "24": "C",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*23",
+   "definition": {
+    "11": "C",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*24",
+   "definition": {
+    "33": "G",
+    "34": "A"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*25",
+   "definition": {
+    "33": "G",
+    "42": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*26",
+   "definition": {
+    "29": "A",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*28",
+   "definition": {
+    "6": "C",
+    "33": "G",
+    "36": "A"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*29",
+   "definition": {
+    "7": "T",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*30",
+   "definition": {
+    "9": "T"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*31",
+   "definition": {
+    "10": "T",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*32",
+   "definition": {
+    "12": "G",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*33",
+   "definition": {
+    "25": "A",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*34",
+   "definition": {
+    "3": "T",
+    "4": "C"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*35",
+   "definition": {
+    "6": "M",
+    "13": "G",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*36",
+   "definition": {},
+   "structural_note": null
+  },
+  {
+   "allele": "*37",
+   "definition": {},
+   "structural_note": null
+  },
+  {
+   "allele": "*39",
+   "definition": {
+    "6": "C",
+    "15": "C",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*40",
+   "definition": {
+    "3": "T",
+    "4": "C",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*41",
+   "definition": {
+    "22": "G",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*42",
+   "definition": {},
+   "structural_note": null
+  },
+  {
+   "allele": "*43",
+   "definition": {
+    "31": "T"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*44",
+   "definition": {
+    "1": "T",
+    "31": "T",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*45",
+   "definition": {
+    "1": "T",
+    "33": "G",
+    "35": "C"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*46",
+   "definition": {
+    "33": "G",
+    "38": "T"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*47",
+   "definition": {
+    "17": "T",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*48",
+   "definition": {
+    "16": "T",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*49",
+   "definition": {
+    "18": "T"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*50",
+   "definition": {
+    "18": "T",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*51",
+   "definition": {
+    "23": "T",
+    "33": "G"
+   },
+   "structural_note": null
+  },
+  {
+   "allele": "*52",
+   "definition": {
+    "33": "G",
+    "37": "A"
+   },
+   "structural_note": null
+  }
+ ]
+}
