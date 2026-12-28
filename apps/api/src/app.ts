@@ -23,7 +23,7 @@ import { turnstileVerifier, type CaptchaVerifier } from "./common/captcha.js";
 export function createApp(opts: { loginRateLimitMax?: number; submissionRateLimitMax?: number; captcha?: CaptchaVerifier } = {}) {
   const app = express();
   app.disable("x-powered-by");
-  if (isProd) app.set("trust proxy", 1);
+  if (isProd) app.set("trust proxy", Number(process.env.TRUST_PROXY_HOPS ?? 1)); // 2 when a CDN proxy (Vercel) sits in front of the host
   app.use(correlationId);
   app.use(helmet());
   app.use(express.json({ limit: "1mb" }));
