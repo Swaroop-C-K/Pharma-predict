@@ -1,0 +1,11 @@
+<!--
+Photo credits — voluntary courtesy, NOT a license requirement.
+All images below are CC0 / Public Domain / attribution-free; none of this
+needs to appear on the rendered page. Keep it here in the source as a
+thank-you to the creators. Do not surface it as visible on-site attribution.
+
+laboratory-pipette-dna-research-1.jpg: "Dna Helix" by Bango Renders (stocksnap, cc0 1.0) — https://stocksnap.io/photo/dna-helix-CHEZDDXUJY
+laboratory-pipette-dna-research-2.jpg: "Researchers at Joint BioEnergy Institute" by U.S. Department of Energy (rawpixel, cc0 1.0) — https://www.rawpixel.com/image/3322305/free-photo-image-research-berkeley-lab-biofuels
+laboratory-pipette-dna-research-3.jpg: "At Oak Ridge National Laboratory" by U.S. Department of Energy (rawpixel, cc0 1.0) — https://www.rawpixel.com/image/3322360/free-photo-image-science-research-experiment-vaccine
+laboratory-pipette-dna-research-4.jpg: "" by Unknown (rawpixel, cc0 1.0) — https://www.rawpixel.com/image/5944421/free-public-domain-cc0-photo
+-->

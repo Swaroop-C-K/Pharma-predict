@@ -1,0 +1,49 @@
+# Render blueprint. A template, not deployed: replace placeholders and read docs/deployment.md first.
+# Uploads need a persistent disk shared by the API and the worker. Render disks attach to ONE service,
+# so run the API and worker as a single service (see docs/deployment.md) or switch storage to an S3-style driver before scaling out.
+databases:
+  - name: pgx-db
+    plan: basic-256mb
+    postgresMajorVersion: "16"
+    ipAllowList: []          # no public access; services connect over the private network
+
+services:
+  - type: web
+    name: pgx-api
+    runtime: docker
+    dockerfilePath: ./apps/api/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/v1/health
+    preDeployCommand: npx prisma migrate deploy && SEED_MODE=reference npx tsx prisma/seed.ts
+    envVars:
+      - { key: NODE_ENV, value: production }
+      - { key: COOKIE_SECURE, value: "true" }
+      - { key: DATABASE_URL, fromDatabase: { name: pgx-db, property: connectionString } }
+      - { key: SESSION_SECRET, generateValue: true }
+      - { key: TURNSTILE_SECRET, sync: false }
+      - { key: COLLECTOR_CODES, sync: false }
+      - { key: APPROVED_CONSENT_VERSIONS, sync: false }
+      - { key: ALLOW_REAL_DATA, value: "false" }
+      - { key: FILE_STORAGE_DIR, value: /data/storage }
+    disk: { name: uploads, mountPath: /data/storage, sizeGB: 10 }
+
+  - type: worker
+    name: pgx-worker
+    runtime: docker
+    dockerfilePath: ./apps/bioinformatics-worker/Dockerfile
+    dockerContext: ./apps/bioinformatics-worker
+    envVars:
+      - { key: DATABASE_URL, fromDatabase: { name: pgx-db, property: connectionString } }
+      - { key: FILE_STORAGE_DIR, value: /data/storage }
+    # Needs the same disk as the API: see the note at the top.
+
+cronJobs:
+  - name: pgx-purge-staging
+    runtime: docker
+    dockerfilePath: ./apps/api/Dockerfile
+    dockerContext: .
+    schedule: "17 3 * * *"
+    startCommand: PURGE_CONFIRM=yes npx tsx src/scripts/purge-staging.ts
+    envVars:
+      - { key: DATABASE_URL, fromDatabase: { name: pgx-db, property: connectionString } }
+      - { key: SESSION_SECRET, generateValue: true }

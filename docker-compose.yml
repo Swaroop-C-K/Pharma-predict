@@ -1,0 +1,80 @@
+# Local full stack:  docker compose up -d --build        (then open http://localhost:8080)
+# Demo data (empty database only):  docker compose --profile demo run --rm seed-demo
+# The defaults below are for a single developer machine. See docs/deployment.md before exposing anything.
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    ports: ["127.0.0.1:5432:5432"]   # localhost only
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+
+  migrate:   # applies migrations and loads roles, genes and the CPIC knowledge base; safe to re-run
+    build: { context: ., dockerfile: apps/api/Dockerfile }
+    command: ["sh", "-c", "npx prisma migrate deploy && SEED_MODE=reference npx tsx prisma/seed.ts"]
+    environment: &dbenv
+      DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
+      SESSION_SECRET: ${SESSION_SECRET}
+    depends_on: { postgres: { condition: service_healthy } }
+    restart: "no"
+
+  seed-demo:   # synthetic cohort and demo logins. Never use on a database holding anything you care about.
+    build: { context: ., dockerfile: apps/api/Dockerfile }
+    command: ["npx", "tsx", "prisma/seed.ts"]
+    profiles: ["demo"]
+    environment:
+      <<: *dbenv
+      NODE_ENV: development
+      SEED_MODE: demo
+      SEED_ADMIN_PASSWORD: ${SEED_ADMIN_PASSWORD}
+      SEED_SUPERADMIN_PASSWORD: ${SEED_SUPERADMIN_PASSWORD}
+    depends_on: { migrate: { condition: service_completed_successfully } }
+    restart: "no"
+
+  api:
+    build: { context: ., dockerfile: apps/api/Dockerfile }
+    environment:
+      <<: *dbenv
+      NODE_ENV: production
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}   # false only because the local stack is plain http. Set true behind HTTPS.
+      TURNSTILE_SECRET: ${TURNSTILE_SECRET}
+      COLLECTOR_CODES: ${COLLECTOR_CODES}
+      APPROVED_CONSENT_VERSIONS: ${APPROVED_CONSENT_VERSIONS}
+      ALLOW_REAL_DATA: ${ALLOW_REAL_DATA:-false}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-200}
+      STAGING_RETENTION_DAYS: ${STAGING_RETENTION_DAYS:-90}
+      SUBMISSION_RATE_LIMIT_MAX: ${SUBMISSION_RATE_LIMIT_MAX:-30}
+      FILE_STORAGE_DIR: /data/storage
+    volumes: ["uploads:/data/storage"]
+    depends_on: { migrate: { condition: service_completed_successfully } }
+    expose: ["4000"]                   # reached through the web container only
+    restart: unless-stopped
+
+  worker:
+    build: { context: apps/bioinformatics-worker }
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
+      FILE_STORAGE_DIR: /data/storage
+    volumes: ["uploads:/data/storage"]
+    depends_on: { migrate: { condition: service_completed_successfully } }
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+      args: { VITE_TURNSTILE_SITEKEY: "${VITE_TURNSTILE_SITEKEY:-}" }
+    ports: ["127.0.0.1:8080:8080"]
+    depends_on: [api]
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  uploads:

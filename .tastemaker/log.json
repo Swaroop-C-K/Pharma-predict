@@ -1,0 +1,12 @@
+[
+ {
+  "ts": "2026-12-28T14:57:31+05:30",
+  "project": "C:/Users/SwaroopA/Documents/Bioinfo_PBL",
+  "surface": "home",
+  "macrostructure": "Feature Stack (tiles) with flow strip",
+  "nav": "top bar, white, underline-active",
+  "hero": "band hero, headline + two actions + jump chips",
+  "footer": "two-column rule line",
+  "notes": "app shell pages use page band + breadcrumb"
+ }
+]
