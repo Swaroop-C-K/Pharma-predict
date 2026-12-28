@@ -22,3 +22,5 @@ uploads/
 .env.*
 !.env.example
 docs/*.zip
+.neon
+admin-credentials.local.txt
