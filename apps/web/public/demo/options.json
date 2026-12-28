@@ -1,0 +1,1 @@
+{"genes":["CYP2C19","CYP2D6"],"medications":["clopidogrel","codeine","escitalopram"],"endpoints":["RESPONSE_IMPROVED","ADVERSE_EFFECT","CHANGE_SCORE"],"defaults":{"minCell":5,"includeLimited":false},"note":"Genes and medications are the owner-approved lists; analyses cannot add new ones."}
